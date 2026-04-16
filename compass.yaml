@@ -1,0 +1,32 @@
+configVersion: 1
+name: cerussi-deletou-git-errado
+description: Repository created by Amazonia Platform for coedados-platform-capability-compass-lohan-deletar
+typeId: Capability
+ownerId: 'ari:cloud:identity::team/67475e7e-6193-4f1d-8e25-548130692086'
+fields:
+  lifecycle: Active
+  tier: 4
+  isMonorepoProject: false
+links:
+  - name: Repositorio
+    type: REPOSITORY
+    url: https://github.com/naturacode/coedados-platform-capability-compass-lohan-deletar
+  - name: ''
+    type: PROJECT
+    url: 'https://natura.atlassian.net/browse/GAED'
+relationships:
+  DEPENDS_ON:
+    - ''
+labels:
+  - databricks-platform
+  - gradle
+  - ingestão
+customFields:
+  - name: 00 - Compass Webhook Enable
+    type: single_select
+    value: 814c74cd-4054-4a4f-8a85-6fb9f544a986
+  - name: HyperCare
+    type: single_select
+    value: 50a1a1cc-5f06-4b6d-a635-b37a91bfbca2
+# Saiba mais sobre como formatar o arquivo compass.yml:
+# https://go.atlassian.com/compass-yml-format
