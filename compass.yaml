@@ -21,6 +21,7 @@ labels:
   - databricks-platform
   - gradle
   - ingestão
+  - test
 customFields:
   - name: 00 - Compass Webhook Enable
     type: single_select
